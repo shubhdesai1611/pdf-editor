@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-app: #FAF6F0;
+  --bg-sidebar: #3D2B1F;
+  --bg-panel: #EDE0CC;
+  --bg-topbar: #F0E8D8;
+  --accent-primary: #C15F3C;
+  --accent-secondary: #D48B3A;
+  --text-primary: #2C1810;
+  --text-secondary: #6B4C38;
+  --border: #D8C9AD;
+  --canvas-bg: #E8DDD0;
+  --shadow: rgba(61, 43, 31, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: var(--bg-app);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Warm scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--parchment, #EDE0CC);
+}
+::-webkit-scrollbar-thumb {
+  background: #9B7B6A;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6B4C38;
+}
+
+/* Canvas cursor overrides */
+.fabric-canvas-wrapper canvas {
+  display: block;
+}
+
+/* Signature canvas */
+.sig-canvas {
+  border: 1.5px solid var(--border);
+  border-radius: 6px;
+  cursor: crosshair;
+  background: #fff;
+}
+
+/* Subtle page shadow */
+.pdf-page-wrapper {
+  box-shadow: 0 4px 24px rgba(61,43,31,0.14), 0 1px 4px rgba(61,43,31,0.08);
+  border-radius: 3px;
+  overflow: hidden;
+}

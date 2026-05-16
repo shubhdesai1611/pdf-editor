@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run test)",
+      "Bash(npm run test:watch)",
+      "Bash(npm run test:coverage)",
+      "Bash(npm run build)",
+      "Bash(npm run dev)",
+      "Bash(npm install *)",
+      "Bash(cp node_modules/pdfjs-dist/build/pdf.worker.min.js public/)"
+    ]
+  }
+}
